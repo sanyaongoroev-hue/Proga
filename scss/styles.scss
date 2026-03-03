@@ -1,0 +1,45 @@
+@import "scss/vars";
+@import "scss/mixins";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: $dark;
+}
+
+a {
+    text-decoration: none;
+    color: $dark;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.btn {
+    @include btn;
+    &.btn-blue {
+        background: $blue;
+        color: $white;
+        &:hover { background: darken($blue, 10%); }
+    }
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+@import "sections";
